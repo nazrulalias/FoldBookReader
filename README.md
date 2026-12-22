@@ -1,6 +1,6 @@
 # FoldBookReader
 
-**A physical-feeling Android ebook & word-synced audiobook reader crafted for foldables (especially Samsung Galaxy Z Fold) and standard Android phones.**
+**A physical-feeling Android ebook & word-synced audiobook reader crafted for foldables (especially Samsung Galaxy Z Fold 8) and standard Android phones.**
 
 [![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK%20(v2.0.0)-2ea44f?style=for-the-badge&logo=android)](../../releases/latest)
 [![Support on SociaBuzz](https://img.shields.io/badge/Support%20Developer-SociaBuzz-ff6b35?style=for-the-badge&logo=heart)](https://sociabuzz.com/yoealias/support)
